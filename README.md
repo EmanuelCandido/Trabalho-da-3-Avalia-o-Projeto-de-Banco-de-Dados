@@ -32,11 +32,11 @@ No Trabalho de Composição (banco vetorial + RAG), a loja ganhou uma **assisten
 
 ## Vídeos
 
-### Banco vetorial + RAG (4 min 27 s)
+### Prévia animada (5 min 30 s)
 
-Demonstração do Trabalho de Composição. Começa com a mesma pergunta respondida sem RAG, quando o modelo inventa o valor do frete grátis, e com RAG, quando ele consulta o banco vetorial, acerta e cita a política da loja. Depois mostra os embeddings e a tabela no pgvector, o chat "Pergunte à NOMA", o laboratório de RAG do painel, a busca por significado, as peças parecidas e o n8n indexando um produto novo.
+Versão editada e animada da demonstração, com efeitos sonoros gravados de bibliotecas livres.
 
-https://github.com/user-attachments/assets/c26f9889-202b-4beb-8697-b7ead0512476
+https://github.com/user-attachments/assets/2843d9fe-3254-4eec-995a-1edb0c9d8d6d
 
 ### Vídeo explicativo (9 min)
 
@@ -44,11 +44,11 @@ Passeio pelo sistema em funcionamento: a loja (vitrine, filtros, produto, carrin
 
 https://github.com/user-attachments/assets/c059524d-9ed4-4378-88c1-4e9ff67be009
 
-### Prévia animada (5 min 30 s)
+### Banco vetorial + RAG (4 min 27 s)
 
-Versão editada e animada da demonstração, com efeitos sonoros gravados de bibliotecas livres.
+Demonstração do Trabalho de Composição. Começa com a mesma pergunta respondida sem RAG, quando o modelo inventa o valor do frete grátis, e com RAG, quando ele consulta o banco vetorial, acerta e cita a política da loja. Depois mostra os embeddings e a tabela no pgvector, o chat "Pergunte à NOMA", o laboratório de RAG do painel, a busca por significado, as peças parecidas e o n8n indexando um produto novo.
 
-https://github.com/user-attachments/assets/2843d9fe-3254-4eec-995a-1edb0c9d8d6d
+https://github.com/user-attachments/assets/c26f9889-202b-4beb-8697-b7ead0512476
 
 ## Telas
 
